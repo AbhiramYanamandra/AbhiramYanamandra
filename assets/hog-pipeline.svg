@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+<title id="t">FPGA HOG accelerator pipeline</title><desc id="d">Workflow schematic from a 32 by 32 image through gradients, histograms and normalisation to a 288-value descriptor.</desc>
+<defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#15120e" stroke-opacity=".08"/></pattern></defs>
+<rect width="800" height="450" fill="#e9e4da"/><rect width="800" height="450" fill="url(#g)"/>
+<g font-family="Arial,sans-serif" fill="#15120e"><text x="48" y="65" font-size="26">FPGA HOG accelerator</text><text x="48" y="100" font-size="16" fill="#655d50">Fixed-point dataflow · pipeline schematic</text></g>
+<g stroke="#b8741f" stroke-width="2" fill="#e9e4da"><rect x="48" y="166" width="216" height="151"/><rect x="292" y="166" width="216" height="151"/><rect x="536" y="166" width="216" height="151"/><path d="M266 242h24m-8-6 8 6-8 6M510 242h24m-8-6 8 6-8 6"/></g>
+<g font-family="Arial,sans-serif" font-size="22" text-anchor="middle" fill="#15120e"><text x="156" y="248">Gradients</text><text x="400" y="248">Histograms</text><text x="644" y="248">Normalisation</text></g>
+<g font-family="Arial,sans-serif" font-size="20" fill="#805017"><text x="48" y="390">32 × 32 image in</text><text x="752" y="390" text-anchor="end">288-value descriptor out</text></g>
+</svg>
