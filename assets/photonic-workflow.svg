@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+<title id="t">Photonic computing correction workflow</title><desc id="d">Schematic of noisy matrix multiplication, numerical correction and model evaluation. This is a workflow illustration, not measured results.</desc>
+<rect width="800" height="450" fill="#0a0b0c"/>
+<g fill="#e6e4df" font-family="Arial,sans-serif"><text x="48" y="65" font-size="26">High-precision photonic computing</text><text x="48" y="100" font-size="16" fill="#acaeac">Honours thesis · workflow schematic</text></g>
+<g stroke="#f0a64b" stroke-width="2" fill="none"><rect x="48" y="167" width="180" height="150" rx="8"/><rect x="310" y="167" width="180" height="150" rx="8"/><rect x="572" y="167" width="180" height="150" rx="8"/><path d="M240 242h55m-10-7 10 7-10 7M502 242h55m-10-7 10 7-10 7"/></g>
+<g fill="#e6e4df" font-family="Arial,sans-serif" text-anchor="middle" font-size="21"><text x="138" y="229">Noisy matrix</text><text x="138" y="259">multiplication</text><text x="400" y="229">Numerical</text><text x="400" y="259">correction</text><text x="662" y="229">Model</text><text x="662" y="259">evaluation</text></g>
+<text x="48" y="390" fill="#f0a64b" font-family="Arial,sans-serif" font-size="20">Six correction schemes. One shared noise model.</text>
+</svg>
