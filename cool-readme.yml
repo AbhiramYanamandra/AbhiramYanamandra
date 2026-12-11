@@ -1,0 +1,10 @@
+user: AbhiramYanamandra
+show: [summary, weekly]
+count:
+  private: false
+  orgs: true
+look:
+  style: dotmatrix
+  color: amber
+  background: 0d0b07
+  animations: true
